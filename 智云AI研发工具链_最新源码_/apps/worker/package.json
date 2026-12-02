@@ -1,0 +1,6 @@
+{
+  "name": "@zy/worker",
+  "private": true,
+  "type": "module",
+  "version": "2.1.0"
+}

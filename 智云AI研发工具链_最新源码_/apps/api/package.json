@@ -1,0 +1,6 @@
+{
+  "name": "@zy/api",
+  "private": true,
+  "type": "module",
+  "version": "2.1.0"
+}

@@ -1,0 +1,52 @@
+{
+  "date": "2026-10-28",
+  "environment": {
+    "platform": "Windows 10.0.26200",
+    "cpu": "Intel Core Ultra 5 125H",
+    "logicalCpus": 18,
+    "memoryGiB": 32,
+    "node": "24.15.0",
+    "npm": "11.12.1"
+  },
+  "commands": [
+    {
+      "command": "npm run typecheck",
+      "status": "passed"
+    },
+    {
+      "command": "npm run lint",
+      "status": "passed"
+    },
+    {
+      "command": "npm test",
+      "status": "passed",
+      "files": 4,
+      "tests": 18
+    },
+    {
+      "command": "npm run test:e2e",
+      "status": "passed",
+      "tests": 3,
+      "viewports": [
+        1280,
+        390
+      ]
+    },
+    {
+      "command": "npm run build",
+      "status": "passed",
+      "warnings": [
+        "Frontend bundle about 1.19 MB before gzip; route/vendor splitting remains an optimization."
+      ]
+    },
+    {
+      "command": "npm run docs:api",
+      "status": "passed",
+      "operations": 64
+    }
+  ],
+  "modelProviderValidation": "not executed; credentials absent; controlled fixture is not a real provider",
+  "linuxValidation": "not executed",
+  "productionDeployment": "not performed",
+  "limitationsDocument": "../acceptance.md"
+}

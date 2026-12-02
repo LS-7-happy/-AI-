@@ -1,0 +1,8 @@
+{
+  "endpoint": "GET changes",
+  "rows": 1001,
+  "sessions": 10,
+  "samples": 100,
+  "p95Ms": 29.627700000000004,
+  "maxMs": 31.780699999999797
+}

@@ -1,0 +1,467 @@
+[
+  {
+    "path": ".env.example",
+    "bytes": 275,
+    "sha256": "875348e2eb93dfac831d7b79a182ebd5849f2f6b9bdc5f8c80ae4d1f0fe04af8"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 127,
+    "sha256": "72f4ce9659b1c379d98970583b44bfa6d96d5f1e9b67bfcb1f0dd90ecb5556f4"
+  },
+  {
+    "path": ".node-version",
+    "bytes": 8,
+    "sha256": "b911698dc3cf3227d34d0ad6727f1c4408791203c9665de99ab959331a1fb07d"
+  },
+  {
+    "path": ".prettierrc.json",
+    "bytes": 81,
+    "sha256": "3a122371f7842e907e786b8f796714feee00abfeae9439197652adb55ca17ee6"
+  },
+  {
+    "path": "README.md",
+    "bytes": 14379,
+    "sha256": "699caeb58f162bf128fd4a128c5a83623b910ebdfe8e0d1f0b9ad08f40505602"
+  },
+  {
+    "path": "apps/api/package.json",
+    "bytes": 85,
+    "sha256": "9f558cc978838613f1c8d9bcad314c61c5ff8a347772b1735fa37d3bd7a59045"
+  },
+  {
+    "path": "apps/api/src/app.ts",
+    "bytes": 64202,
+    "sha256": "fac2b0d8359267950f31b3cc3ef3aa3aa611991426fd442145c803df1addbebe"
+  },
+  {
+    "path": "apps/api/src/config.ts",
+    "bytes": 1370,
+    "sha256": "7e680a40847729b1b453f3906901434bd9502b2772dcf2a67d4b60e34cc8babe"
+  },
+  {
+    "path": "apps/api/src/db.ts",
+    "bytes": 2842,
+    "sha256": "a8d1b6a614ec711361b39a91ef1f6d1687ddc3457a1954c46001bf2dca0cba2d"
+  },
+  {
+    "path": "apps/api/src/index.ts",
+    "bytes": 808,
+    "sha256": "f3ac87f7deeee451bd352ad112578613e3fdfae5713cf8cbd159b4691ae6d8e1"
+  },
+  {
+    "path": "apps/api/src/security.ts",
+    "bytes": 630,
+    "sha256": "3def4cebf478a93e1816376359333941f90659df68d5f61cc0ef29516b5e2778"
+  },
+  {
+    "path": "apps/web/index.html",
+    "bytes": 313,
+    "sha256": "746980c0e7c159c20222f44792dc715c5be10a1dcc59e360357de04a928411c4"
+  },
+  {
+    "path": "apps/web/package.json",
+    "bytes": 253,
+    "sha256": "52bb0f2e90b3e3470dc432580bc3b02e83b57ab7da6685ed189e5dcda0f683e9"
+  },
+  {
+    "path": "apps/web/src/App.vue",
+    "bytes": 6640,
+    "sha256": "8608f9b20bdc55b9b83192fae077f6ef4ec615665203ed2c7a264ffba6a0f4b1"
+  },
+  {
+    "path": "apps/web/src/api.ts",
+    "bytes": 2233,
+    "sha256": "1fb259321ce765bbd1a8cf48418693c6f4e22c3cc654022088835ec515733bf8"
+  },
+  {
+    "path": "apps/web/src/components/Feedback.vue",
+    "bytes": 360,
+    "sha256": "eebec4c886b22c2c46ecf3af0038750e2b85d9e8052104d8f968d4892e4e2564"
+  },
+  {
+    "path": "apps/web/src/main.ts",
+    "bytes": 871,
+    "sha256": "2562c221f8a23193ede23a66d91c9d79cfaf14221781cf4a621a335929ceb3e7"
+  },
+  {
+    "path": "apps/web/src/pages/Changes.vue",
+    "bytes": 27195,
+    "sha256": "2a8b3188745e3a0c99630c312719c75c2af0d1c07276e099384fe610ecfda93d"
+  },
+  {
+    "path": "apps/web/src/pages/Management.vue",
+    "bytes": 30267,
+    "sha256": "1f648596d5e6532adb15a4021fef3010a2f345043fddf50c67e7f30600b3639b"
+  },
+  {
+    "path": "apps/web/src/pages/Workbench.vue",
+    "bytes": 16568,
+    "sha256": "6268a9afdd8c7603faaa47fab7be4f26afdee86f6ffd4c91e0b3c3ea9f3e89a8"
+  },
+  {
+    "path": "apps/web/src/store.ts",
+    "bytes": 1879,
+    "sha256": "60b8adf6599ca9496af5c91317ec380519569868716098d8954b5be70351f296"
+  },
+  {
+    "path": "apps/web/src/style.css",
+    "bytes": 12260,
+    "sha256": "9600c741555319f03579229115fe721e5388239e1a3aa245f540b9841a3e46bf"
+  },
+  {
+    "path": "apps/web/tsconfig.json",
+    "bytes": 213,
+    "sha256": "43142bf808949b5128845cef72cefaa003802846a821ca7bcab18c9b69e2d4ea"
+  },
+  {
+    "path": "apps/web/vite.config.ts",
+    "bytes": 362,
+    "sha256": "2fb7ad0695173fd11fd6e13eff6eb1175f08c8f8f22920ee0fc00067d00fa9c5"
+  },
+  {
+    "path": "apps/worker/package.json",
+    "bytes": 88,
+    "sha256": "2e984171c01be14186b717205afbbb09484a66928bf47563f0074422fd797189"
+  },
+  {
+    "path": "apps/worker/src/index.ts",
+    "bytes": 5034,
+    "sha256": "ed464c9ebceb283e2220de1daae4ec4b4c6f573640804498a6d39b7a1ea87259"
+  },
+  {
+    "path": "docs/CodeArts-dsh-1017分阶段开发需求说明书.md",
+    "bytes": 45030,
+    "sha256": "734fae5134e15c5f4bf4762a59bc6768e07423dd18446bcd94f158f3e78f432b"
+  },
+  {
+    "path": "docs/CodeArts-dsh-1017逐阶段开发指令.md",
+    "bytes": 14485,
+    "sha256": "a868b070083c9f11e49d3c3f2894bdd5369fa696b989539e9dc2d4ffe514ba06"
+  },
+  {
+    "path": "docs/openapi.yaml",
+    "bytes": 229406,
+    "sha256": "2054f7135e87b3d824dde4a88bc4ba6d2755cc3b0465e6f6db97c65b105b7ffe"
+  },
+  {
+    "path": "docs/stages/S00-plan.md",
+    "bytes": 683,
+    "sha256": "b8c3bbbb607f7391ea67efcb32351bf4708121494628e44abd88799e55ce119a"
+  },
+  {
+    "path": "docs/stages/S00-report.md",
+    "bytes": 2537,
+    "sha256": "b72016b6ae8135de9f28a0775a39782a26e862c68eba522bee8fa7cdd53537fb"
+  },
+  {
+    "path": "docs/stages/S01-report.md",
+    "bytes": 2550,
+    "sha256": "d379ec8bbd8c9951a81c0188f168c97ff87477063a46cfa95355c2f97cf1bfc1"
+  },
+  {
+    "path": "docs/stages/S02-report.md",
+    "bytes": 2541,
+    "sha256": "be69f8c29f26c23c5f889f2684cd3e444eb77f36c88cc03b153d125b25bee093"
+  },
+  {
+    "path": "docs/stages/S03-report.md",
+    "bytes": 2532,
+    "sha256": "251157abd84cb5649123b6f81cf87a441dd889d7dfab34022dd0d59448d69b9f"
+  },
+  {
+    "path": "docs/stages/S04-report.md",
+    "bytes": 2613,
+    "sha256": "85947e6e358ba757317d58565ebc97d121ea2833dbaaf65ba4dc9b7151f7ef4c"
+  },
+  {
+    "path": "docs/stages/S05-report.md",
+    "bytes": 2615,
+    "sha256": "26d028bb9434b7940c83c4c501e933ab8d7788c02f197aff3126260bc3c620e0"
+  },
+  {
+    "path": "docs/stages/S06-report.md",
+    "bytes": 2554,
+    "sha256": "c63e752ed670385b7862c12621b3044493939f9f5e81b4c93233277afc05df8e"
+  },
+  {
+    "path": "docs/stages/S07-report.md",
+    "bytes": 2571,
+    "sha256": "c211e6d762fd5552a7084269cfcd60f66cefa8b6726ec5d45728567179b1bb8c"
+  },
+  {
+    "path": "docs/stages/S08-report.md",
+    "bytes": 2558,
+    "sha256": "104bcef1938e5df051563b06b27d7ad4eaf31da8fd31b2693de0edc0c3604107"
+  },
+  {
+    "path": "docs/stages/acceptance.md",
+    "bytes": 7430,
+    "sha256": "b38447401ce0075e2e3a2fa2292adca28a1d69e4291442cc2eb0cb5245f50988"
+  },
+  {
+    "path": "docs/stages/evidence/members-mobile.png",
+    "bytes": 53390,
+    "sha256": "2ce16ad1e9518df26583faf32035550ec34d36b31710bfdc5128499969ff0ffc"
+  },
+  {
+    "path": "docs/stages/evidence/performance.json",
+    "bytes": 154,
+    "sha256": "425c8b4ec4376420ba196b4f01327e2c887b546d291b18e1f57d608ad5493025"
+  },
+  {
+    "path": "docs/stages/evidence/publication-1280.png",
+    "bytes": 126153,
+    "sha256": "bcbd06b62125b2c9d6541b7f2c5d72cf43a6684f96248ae69a39a6ac274aa3b1"
+  },
+  {
+    "path": "docs/stages/evidence/publication-390.png",
+    "bytes": 87983,
+    "sha256": "0672e8721909c33a99f6a2e433b247917edd77b7ceea7a287c2793096bf45868"
+  },
+  {
+    "path": "docs/stages/evidence/verification.json",
+    "bytes": 1221,
+    "sha256": "87060f3170752ebe7b259aa40f33da8ed0fdaa3a490bec4bfb71cf1e2501f2a7"
+  },
+  {
+    "path": "docs/stages/progress.md",
+    "bytes": 2293,
+    "sha256": "9fddacbf6aa8963f62fb8f52bdac889be5788e43925f34a60553b54e85387426"
+  },
+  {
+    "path": "docs/stages/source-manifest.json",
+    "bytes": 5685,
+    "sha256": "8c5aed64be533bbf18e48dda6fd1b496a135ed64cdbcc53916cb3ba8b1e807c6"
+  },
+  {
+    "path": "docs/创星杯比赛_PPT展示规划_15页.md",
+    "bytes": 27026,
+    "sha256": "273b0115bd46605406ec63be3925436c203a3fd07f80aaf10742821087a9fdc7"
+  },
+  {
+    "path": "docs/前后端优化与数据库操作说明_20261101.md",
+    "bytes": 5277,
+    "sha256": "252822bc73f69354205137eea786f4017d786e4e8c4b61efeb44377f6ba9d8fd"
+  },
+  {
+    "path": "docs/前端开发说明.md",
+    "bytes": 14484,
+    "sha256": "e4e24bf79d98bef2f49ad3be5c29dd1c25325390b59ad881507d5e0d8325d343"
+  },
+  {
+    "path": "docs/后端与CLI开发说明.md",
+    "bytes": 21512,
+    "sha256": "f20cc7da3b4f48428a503a38fbaecbd5ba20d78c5ebfbc6c8de5b9770e88a5fa"
+  },
+  {
+    "path": "docs/展示素材/优化后_需求保存与数据库读取.png",
+    "bytes": 161374,
+    "sha256": "904a19eb6e249137cdbd9eb06c925ede6154566106f6ff84cac2366a60750e44"
+  },
+  {
+    "path": "docs/展示素材/智云AI_项目成果缩略图.png",
+    "bytes": 356435,
+    "sha256": "d71d128514822b4f242036af35f202324175655aa7927a686b6a418bc32aea4f"
+  },
+  {
+    "path": "docs/平台使用说明.md",
+    "bytes": 6678,
+    "sha256": "dc947d3640a47840b1e81d342bdadbac04f171b2c1fba1920383ffc6036736e3"
+  },
+  {
+    "path": "docs/开发监控问题记录.md",
+    "bytes": 5177,
+    "sha256": "0af4626c64660d10551b73880643e90c6c88e788f1c8f1164695a43c4ac86a90"
+  },
+  {
+    "path": "docs/当前项目功能优化说明_20261101.md",
+    "bytes": 9455,
+    "sha256": "13920d8554bbe7b45ff76a5342136992aa2ed681cbaf71d918a1e9412b39b297"
+  },
+  {
+    "path": "docs/技术报告编写说明_两人分工_总分总.md",
+    "bytes": 14334,
+    "sha256": "78912a5280cc6e6d921c8022bd5ec17c7c073ca55aa5e053cf3dac9c41497ee9"
+  },
+  {
+    "path": "docs/接口与数据契约.md",
+    "bytes": 18689,
+    "sha256": "2d28092b2566969cd090bd03b9269b474a81d926fd8c079afc66702a66e6428d"
+  },
+  {
+    "path": "docs/本地运行与部署.md",
+    "bytes": 9062,
+    "sha256": "259f8d495730048083265b79321acdef5fe0c3e885458720009c872288678b44"
+  },
+  {
+    "path": "docs/模型连接接口说明.md",
+    "bytes": 2302,
+    "sha256": "bc6b0ac77945fb109aa4c5476bf7456eb8454b5e01a8a4d369adb51f502cd319"
+  },
+  {
+    "path": "eslint.config.js",
+    "bytes": 1725,
+    "sha256": "1f8534cae4fa152c46136a9c2029834b5d40b4732ca7b0bc1abcabefa3d7cd77"
+  },
+  {
+    "path": "migrations/001_initial.sql",
+    "bytes": 3631,
+    "sha256": "d7643c0995b7618b6a438f7979d4a8886358b7dd154c49185248f3931bbd7353"
+  },
+  {
+    "path": "package-lock.json",
+    "bytes": 265415,
+    "sha256": "b85f23d410247f8697e7455b1eaa711259da429dd4fab6de9638956b022790c7"
+  },
+  {
+    "path": "package.json",
+    "bytes": 2147,
+    "sha256": "98b7faf446a432d62e517e953ba45594a04d40bb161538d6002878fde3cdb33b"
+  },
+  {
+    "path": "packages/contracts/package.json",
+    "bytes": 103,
+    "sha256": "266ab316c14c496cf91ac5261b42a61711df73df71e6178bc9840094c9f4492f"
+  },
+  {
+    "path": "packages/contracts/src/index.ts",
+    "bytes": 5575,
+    "sha256": "19034239e84fc4e971af5605eb1fb4c6bc524c709b7fcb2177aaabe5febaf0d4"
+  },
+  {
+    "path": "packages/core/package.json",
+    "bytes": 98,
+    "sha256": "c28214dc63faaa2fc996903563652eba13a3463996703327aa997e04252b8dec"
+  },
+  {
+    "path": "packages/core/src/cli.ts",
+    "bytes": 19056,
+    "sha256": "084f576c5c938d831af9270eb72581f46baa2afdd9c37a132c556a95d2a0f65e"
+  },
+  {
+    "path": "packages/core/src/execution.ts",
+    "bytes": 7374,
+    "sha256": "9befdec362155cef7c9b93aa735248809ff688c1bbc0c47d9b15e2337593a524"
+  },
+  {
+    "path": "packages/core/src/index.ts",
+    "bytes": 4111,
+    "sha256": "ae2aac8f215d2aa4384ffe7c7dd816840dd6b60c31003829eb9c5c336ff07879"
+  },
+  {
+    "path": "packages/core/src/model.ts",
+    "bytes": 2228,
+    "sha256": "b9ae9c2309d7c0e43f076973562650bf26922e18212ae60fabf8d28609569b3d"
+  },
+  {
+    "path": "playwright.config.ts",
+    "bytes": 742,
+    "sha256": "bd3724c070bfe181932a947654064ffbd4cc3ceb8fe1cfccfb9659a38df49c54"
+  },
+  {
+    "path": "scripts/admin.ts",
+    "bytes": 1303,
+    "sha256": "323fc104330d583aad7e095357aee4804d93c8cf8605a31e1ea9677fbd4ee0c9"
+  },
+  {
+    "path": "scripts/backup.mjs",
+    "bytes": 35,
+    "sha256": "83a35e95e7459ea6003c9e91c030d85fd0892341b1a62aee8ed70dbd706c8756"
+  },
+  {
+    "path": "scripts/backup.ts",
+    "bytes": 1856,
+    "sha256": "462494c4d389af33a5d284ae42e6aca96e0b5704b48aa5b1bca40d62bb1dc30a"
+  },
+  {
+    "path": "scripts/create-achievement-thumbnail.py",
+    "bytes": 2631,
+    "sha256": "f6007e503a973e48b9fb9fdc38617c9c7e6fe4ebb8c68c32fd3ad46611e3e74d"
+  },
+  {
+    "path": "scripts/migrate.ts",
+    "bytes": 236,
+    "sha256": "78111b82eabcbf92ef839a557e16f676a41f4dbaef5589b21121729bdd010a84"
+  },
+  {
+    "path": "scripts/openapi.ts",
+    "bytes": 18095,
+    "sha256": "294e6120fb4c8dd71155efe7008fa1bf5f69e5bc904b307ae1365e32dc566bdd"
+  },
+  {
+    "path": "scripts/restore.mjs",
+    "bytes": 36,
+    "sha256": "daa28bbd43bff19fae09231516ca506546401648bcfcdada107654dd96d9c622"
+  },
+  {
+    "path": "scripts/restore.ts",
+    "bytes": 2006,
+    "sha256": "9d40184b163804d8eff826ebdb3ed8c8924f337ba04e9ae5c2a7891cea1fee79"
+  },
+  {
+    "path": "scripts/seed-demo.ts",
+    "bytes": 4643,
+    "sha256": "44c29c0711474737bb4ce8c8e15a8cd1abad3adc55838658f6988e9b2607006f"
+  },
+  {
+    "path": "scripts/start-local.ps1",
+    "bytes": 2112,
+    "sha256": "322c0a67a1ce4f869fe2546a2a22455f6e778ef6fde5d7209435cd7fbef80e58"
+  },
+  {
+    "path": "tests/api.test.ts",
+    "bytes": 20604,
+    "sha256": "ff60a678074e8a62797b13732197be65c7df3ecf6a6245c83e04060dd9ce12a5"
+  },
+  {
+    "path": "tests/cli.test.ts",
+    "bytes": 6018,
+    "sha256": "6ebb7f6bd27aac485f0d78adb39c7baf45bc7cc17a71b1678ed2ed034395d201"
+  },
+  {
+    "path": "tests/e2e-server.ts",
+    "bytes": 1287,
+    "sha256": "9c43f1b750d8e5b85ac61964177c6d8de348e8225d0b25ddff563a3678631f13"
+  },
+  {
+    "path": "tests/e2e/workspace.spec.ts",
+    "bytes": 8732,
+    "sha256": "c4294b1e780523718f42bf2c937a676897196234188c724da3eab3d574b7bed0"
+  },
+  {
+    "path": "tests/execution.test.ts",
+    "bytes": 2823,
+    "sha256": "0377136a95b1cfbf08ddff188afe3604c2c880f113e898d496d998b8a1b3876a"
+  },
+  {
+    "path": "tests/helpers.ts",
+    "bytes": 3071,
+    "sha256": "659488df5f2953b5792a4e1a63c7fdc8899bc02c004aabc56638cd575e4da85b"
+  },
+  {
+    "path": "tests/maintenance.test.ts",
+    "bytes": 2690,
+    "sha256": "75f708dfc52d5abd0f00406aee922dbb8f08f706ebb0402bfa756026bde475ca"
+  },
+  {
+    "path": "toolchain/zy.mjs",
+    "bytes": 32,
+    "sha256": "6d511cb564e31d07b4e5ccb46b865e7b1d7a7297e025458a63e97677a45f6fd7"
+  },
+  {
+    "path": "tsconfig.json",
+    "bytes": 540,
+    "sha256": "95ac663a8f75bc2faeee4c0bcd94ab4e94c176036363e20df1701b93f3652114"
+  },
+  {
+    "path": "tsup.config.ts",
+    "bytes": 528,
+    "sha256": "cffe5c29a7bdbbb814417b6f496858531549b8c75cebfd6a93fb7e1664729fb4"
+  },
+  {
+    "path": "vitest.config.ts",
+    "bytes": 169,
+    "sha256": "6755ddaaa47337bddd6f53d3dd1653a8943a762b61c95296d438ae80be62e145"
+  }
+]
